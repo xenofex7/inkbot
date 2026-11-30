@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-30
+
+### Added
+- A simulator lets you try the app without a plotter connected
+- Eight new single-line fonts: cursive scripts, a serif italic and two blackletter styles
+- A font sample template writes every font on a single A4 sheet so you can compare them
+- A depth test draws one labelled line per pen depth across the sheet to help you find the right setting
+- AI drawing now creates several images per run, keeps a history of earlier results and starts with better default settings
+
+### Changed
+- Traced outlines are drawn as closed shapes, and single-line drawings connect all strokes into one continuous line
+- The app now asks before resetting the travel area to the maximum
+- The paper and margin fields in the card panel now match the template field
+
 ## [1.0.1] - 2026-11-24
 
 ### Added
