@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/xenofex7/inkbot/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xenofex7/inkbot" alt="license"></a>
-  <img src="https://img.shields.io/badge/node-22-339933?logo=node.js&logoColor=white" alt="node 22">
+  <img src="https://img.shields.io/badge/node-26-339933?logo=node.js&logoColor=white" alt="node 26">
   <img src="https://img.shields.io/github/last-commit/xenofex7/inkbot" alt="last commit">
   <img src="https://img.shields.io/github/commit-activity/y/xenofex7/inkbot" alt="commit activity">
 </p>
