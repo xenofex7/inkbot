@@ -1,4 +1,11 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
-	"extends": ["github>xenofex7/renovate-config:automerge"]
+	"extends": ["github>xenofex7/renovate-config:automerge"],
+	"packageRules": [
+		{
+			"description": "Skip TypeScript 7.0: SvelteKit and svelte-check require ^7.1.0. The update returns once 7.1 is stable.",
+			"matchPackageNames": ["typescript"],
+			"allowedVersions": "<7.0.0 || >=7.1.0"
+		}
+	]
 }
